@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar Senha | LucasMK</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style-login.css"> <style>
+        .step-2 { display: none; } /* Esconde o sucesso inicialmente */
+        .btn-back { display: inline-flex; align-items: center; gap: 5px; color: var(--gray); text-decoration: none; font-size: 0.9rem; margin-top: 20px; font-weight: 600; transition: 0.3s; }
+        .btn-back:hover { color: var(--primary); }
+    </style>
+</head>
+<body>
+
+    <div class="login-container">
+        <div id="step1">
+            <div class="login-header">
+                <div class="logo-login">
+                    <i class="ph-fill ph-key"></i>
+                    <span>Esqueceu a <span> SENHA?</span></span>
+                </div>
+                <h1>Recuperar Acesso</h1>
+                <p>Insira seu e-mail cadastrado e enviaremos um link para criar uma nova senha.</p>
+            </div>
+
+            <form id="recoverForm" class="login-form">
+                <div class="input-group">
+                    <label for="email">E-mail de Cadastro</label>
+                    <div class="input-field">
+                        <i class="ph ph-envelope"></i>
+                        <input type="email" id="email" placeholder="seu@email.com" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn-login" id="btnRecover">Enviar Instruções</button>
+            </form>
+        </div>
+
+        <div id="step2" class="step-2">
+            <div class="login-header">
+                <i class="ph-fill ph-check-circle" style="font-size: 4rem; color: #2ecc71; margin-bottom: 20px;"></i>
+                <h1>E-mail Enviado!</h1>
+                <p>Verifique sua caixa de entrada (e a pasta de spam) em <strong id="userEmail">...</strong> para redefinir sua senha.</p>
+            </div>
+            <button class="btn-login" onclick="window.location.href='login.html'">Voltar ao Login</button>
+        </div>
+
+        <a href="login.html" class="btn-back"><i class="ph ph-arrow-left"></i> Voltar para o Login</a>
+    </div>
+
+    <script src="script-recuperar.js"></script>
+</body>
+</html>

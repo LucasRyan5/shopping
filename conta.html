@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Conta | SuaLojaAQUI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css"> <link rel="stylesheet" href="style-conta.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="header-main-row">
+                <a href="index.html" class="logo">
+                    <i class="ph-fill ph-user-circle"></i>
+                    <span>Seu<span>PERFIL</span></span>
+                </a>
+                <a href="index.html" class="back-link">Sair</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container account-container">
+        <section class="profile-header">
+            <div class="avatar-wrapper">
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix" alt="Avatar">
+                <button class="change-photo"><i class="ph ph-camera"></i></button>
+            </div>
+            <div class="profile-info">
+                <h2 id="userName">Olá, João Silva</h2>
+                <p id="userEmail">joao.silva@email.com</p>
+                <span class="badge-vip">Cliente Prime</span>
+            </div>
+        </section>
+
+        <section class="account-grid">
+            <div class="account-card" onclick="window.location.href='meuspedidos.html'">
+                <i class="ph ph-package"></i>
+                <span>Meus Pedidos</span>
+                <small>Ver histórico</small>
+            </div>
+            <div class="account-card" onclick="window.location.href='rastreio.html'">
+                <i class="ph ph-map-pin-line"></i>
+                <span>Rastreio</span>
+                <small>Onde está meu item?</small>
+            </div>
+            <div class="account-card">
+                <i class="ph ph-heart"></i>
+                <span>Favoritos</span>
+                <small>Meus desejos</small>
+            </div>
+            <div class="account-card">
+                <i class="ph ph-ticket"></i>
+                <span>Cupons</span>
+                <small>Meus descontos</small>
+            </div>
+        </section>
+
+        <section class="settings-list">
+            <h3>Configurações de Conta</h3>
+            
+            <div class="settings-item">
+                <div class="item-icon"><i class="ph ph-user-focus"></i></div>
+                <div class="item-text">
+                    <strong>Dados Pessoais</strong>
+                    <p>Nome, CPF e telefone</p>
+                </div>
+                <i class="ph ph-caret-right"></i>
+            </div>
+
+            <div class="settings-item">
+                <div class="item-icon"><i class="ph ph-map-trifold"></i></div>
+                <div class="item-text">
+                    <strong>Meus Endereços</strong>
+                    <p>Gerenciar locais de entrega</p>
+                </div>
+                <i class="ph ph-caret-right"></i>
+            </div>
+
+            <div class="settings-item">
+                <div class="item-icon"><i class="ph ph-shield-check"></i></div>
+                <div class="item-text">
+                    <strong>Segurança</strong>
+                    <p>Mudar senha e e-mail</p>
+                </div>
+                <i class="ph ph-caret-right"></i>
+            </div>
+        </section>
+
+        <button class="btn-logout" id="btnLogout">Sair da Conta</button>
+    </main>
+
+    <script src="script-conta.js"></script>
+</body>
+</html>

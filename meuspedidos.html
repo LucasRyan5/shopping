@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Pedidos | SuaLojaAQUI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css"> <link rel="stylesheet" href="style-pedidos.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="header-main-row">
+                <a href="index.html" class="logo">
+                    <i class="ph-fill ph-package"></i>
+                    <span>Lucas<span>PEDIDOS</span></span>
+                </a>
+                <a href="conta.html" class="back-link"><i class="ph ph-user"></i> Voltar ao Perfil</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container pedidos-container">
+        <h1 class="page-title">Histórico de Pedidos</h1>
+
+        <div class="orders-list">
+            <div class="order-card">
+                <div class="order-header">
+                    <span class="order-id">Pedido #8842</span>
+                    <span class="order-date">15 Mar 2026</span>
+                </div>
+                
+                <div class="order-body">
+                    <div class="order-product">
+                        <img src="https://picsum.photos/100/100?random=1" alt="Produto">
+                        <div class="product-details">
+                            <h3>Fone de Ouvido Bluetooth TWS i12</h3>
+                            <p>Quantidade: 1</p>
+                            <span class="price-tag">R$ 29,90</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="order-footer">
+                    <div class="status-indicator">
+                        <span class="dot pulse"></span>
+                        <span class="status-text">Em trânsito</span>
+                    </div>
+                    <button class="btn-action" onclick="window.location.href='rastreio.html'">Rastrear</button>
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-header">
+                    <span class="order-id">Pedido #8521</span>
+                    <span class="order-date">10 Mar 2026</span>
+                </div>
+                
+                <div class="order-body">
+                    <div class="order-product">
+                        <img src="https://picsum.photos/100/100?random=2" alt="Produto">
+                        <div class="product-details">
+                            <h3>Smartwatch Série 8 Ultra Pro</h3>
+                            <p>Quantidade: 1</p>
+                            <span class="price-tag">R$ 145,00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="order-footer">
+                    <div class="status-indicator">
+                        <span class="dot completed"></span>
+                        <span class="status-text green">Entregue</span>
+                    </div>
+                    <button class="btn-action outline">Ver Detalhes</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="script-pedidos.js"></script>
+</body>
+</html>

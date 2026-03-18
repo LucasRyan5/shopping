@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rastrear Pedido | SuaLojaAQUI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css"> <link rel="stylesheet" href="style-rastreio.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="header-main-row">
+                <a href="index.html" class="logo">
+                    <i class="ph-fill ph-truck"></i>
+                    <span>Lucas<span>RASTREIO</span></span>
+                </a>
+                <a href="index.html" class="back-home">Voltar à Loja</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container rastreio-container">
+        <section class="search-box">
+            <h1>Acompanhe seu pedido</h1>
+            <p>Insira o código de rastreio enviado no seu e-mail.</p>
+            <div class="input-track">
+                <input type="text" id="trackInput" placeholder="Ex: BR123456789X">
+                <button id="btnTrack">Rastrear</button>
+            </div>
+        </section>
+
+        <section id="trackResult" class="track-result" style="display: none;">
+            <div class="order-info">
+                <span>Pedido: <strong>#8842</strong></span>
+                <span>Status: <strong class="status-tag">Em trânsito</strong></span>
+            </div>
+
+            <div class="tracking-stepper">
+                <div class="step active">
+                    <div class="step-icon"><i class="ph ph-check"></i></div>
+                    <div class="step-text">Pedido Confirmado</div>
+                </div>
+                <div class="step active">
+                    <div class="step-icon"><i class="ph ph-check"></i></div>
+                    <div class="step-text">Em Separação</div>
+                </div>
+                <div class="step current">
+                    <div class="step-icon"><i class="ph ph-truck"></i></div>
+                    <div class="step-text">Em Trânsito</div>
+                </div>
+                <div class="step">
+                    <div class="step-icon"><i class="ph ph-house"></i></div>
+                    <div class="step-text">Entregue</div>
+                </div>
+            </div>
+
+            <div class="track-history">
+                <div class="history-item">
+                    <div class="history-date">18 Mar - 10:30</div>
+                    <div class="history-desc">
+                        <strong>Objeto em trânsito</strong>
+                        <p>De: Unidade de Tratamento (Rio de Janeiro) / Para: Sua Região</p>
+                    </div>
+                </div>
+                <div class="history-item">
+                    <div class="history-date">17 Mar - 15:45</div>
+                    <div class="history-desc">
+                        <strong>Objeto postado</strong>
+                        <p>O vendedor postou seu produto nos correios.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script-rastreio.js"></script>
+</body>
+</html>

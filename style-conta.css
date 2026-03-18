@@ -1,0 +1,66 @@
+:root {
+    --primary: #ee4d2d;
+    --bg: #f8f9fa;
+    --white: #ffffff;
+    --text-dark: #2d3436;
+    --text-gray: #636e72;
+}
+
+.account-container { padding: 30px 15px; max-width: 700px !important; }
+
+/* Cabeçalho do Perfil */
+.profile-header {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    margin-bottom: 25px;
+}
+
+.avatar-wrapper { position: relative; }
+.avatar-wrapper img { width: 85px; height: 85px; border-radius: 50%; background: #eee; border: 3px solid var(--primary); }
+.change-photo { 
+    position: absolute; bottom: 0; right: 0; 
+    background: var(--primary); color: white; border: none;
+    width: 28px; height: 28px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer; font-size: 0.9rem;
+}
+
+.profile-info h2 { font-size: 1.3rem; color: var(--text-dark); }
+.profile-info p { font-size: 0.9rem; color: var(--text-gray); margin-bottom: 8px; }
+.badge-vip { background: #fff3e0; color: #ff9800; font-size: 0.7rem; font-weight: 800; padding: 4px 10px; border-radius: 20px; text-transform: uppercase; }
+
+/* Grade de Atalhos */
+.account-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 25px; }
+.account-card { 
+    background: white; padding: 20px; border-radius: 15px; text-align: center;
+    cursor: pointer; transition: 0.3s; border: 1px solid #eee;
+}
+.account-card:hover { transform: translateY(-3px); border-color: var(--primary); }
+.account-card i { font-size: 2rem; color: var(--primary); margin-bottom: 10px; }
+.account-card span { display: block; font-weight: 700; font-size: 0.95rem; }
+.account-card small { color: var(--text-gray); font-size: 0.75rem; }
+
+/* Itens de Configuração */
+.settings-list { background: white; border-radius: 20px; padding: 10px; margin-bottom: 30px; }
+.settings-list h3 { padding: 15px; font-size: 1rem; color: var(--text-dark); }
+.settings-item { 
+    display: flex; align-items: center; padding: 15px; gap: 15px;
+    cursor: pointer; border-bottom: 1px solid #f9f9f9; transition: 0.2s;
+}
+.settings-item:last-child { border: none; }
+.settings-item:hover { background: #fffafa; }
+.item-icon { width: 40px; height: 40px; background: #f0f0f0; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; color: #555; }
+.item-text { flex: 1; }
+.item-text strong { font-size: 0.9rem; }
+.item-text p { font-size: 0.75rem; color: var(--text-gray); }
+
+.btn-logout { 
+    width: 100%; padding: 15px; background: #ffebee; color: #d32f2f;
+    border: none; border-radius: 15px; font-weight: 800; cursor: pointer; transition: 0.3s;
+}
+.btn-logout:hover { background: #ffcdd2; }

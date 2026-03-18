@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Lucas MK</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style-login.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="login-header">
+            <a href="index.html" class="logo-login">
+                <i class="ph-fill ph-shopping-bag-open"></i>
+                <span>Lucas<span>MK</span></span>
+            </a>
+            <h1>Bem-vindo de volta!</h1>
+            <p>Acesse sua conta para ver seus pedidos.</p>
+        </div>
+
+        <form id="loginForm" class="login-form">
+            <div class="input-group">
+                <label for="email">E-mail</label>
+                <div class="input-field">
+                    <i class="ph ph-envelope"></i>
+                    <input type="email" id="email" placeholder="seu@email.com" required>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <div class="label-row">
+                    <label for="password">Senha</label>
+                    <a href="esqueceu.html" class="forgot-pass">Esqueceu?</a>
+                </div>
+                <div class="input-field">
+                    <i class="ph ph-lock"></i>
+                    <input type="password" id="password" placeholder="••••••••" required>
+                    <i class="ph ph-eye" id="togglePass" style="cursor: pointer;"></i>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-login">Entrar</button>
+        </form>
+
+        <div class="divider">
+            <span>ou entre com</span>
+        </div>
+
+        <div class="social-login">
+            <button class="btn-social google">
+                <i class="ph-fill ph-google-logo"></i> Google
+            </button>
+            <button class="btn-social facebook">
+                <i class="ph-fill ph-facebook-logo"></i> Facebook
+            </button>
+        </div>
+
+        <p class="signup-link">
+            Não tem uma conta? <a href="cadastrase.html">Cadastre-se</a>
+        </p>
+    </div>
+
+    <script src="script-login.js"></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucas MK | Achadinhos Premium</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div id="splash-screen">
+        <div class="splash-content">
+            <div class="splash-logo">
+                <a href="meucarrinho.html" class="cart-icon-link"></a>
+                <i class="ph-ph-shopping-cart"></i>
+                <span>Lucas<span>MK</span></span>
+            </div>
+            <div class="loader"></div>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="header-main-row">
+                <div class="logo" onclick="window.location.reload()">
+                    <i class="ph-fill ph-shopping-bag-open"></i>
+                    <span>Lucas<span>MK</span></span>
+                </div>
+
+                <div class="search-bar">
+                    <input type="text" placeholder="Buscar produtos, marcas e lojas...">
+                    <button class="btn-search"><i class="ph ph-magnifying-glass"></i></button>
+                </div>
+
+                <div class="actions">
+                    <div class="action-item"><i class="ph ph-user"></i></div>
+                    <div class="action-item cart">
+                        <div class="action-item" onclick="window.location.href='meucarrinho.html'" style="cursor: pointer;">
+                            <i class="ph ph-shopping-cart"></i>
+  
+
+</a>
+</div>
+                        <span class="badge" id="cartCount">0</span>
+                    </div>
+                </div>
+            </div>
+            <link rel="icon" type="image/png" href="meucarrinho.html">
+
+            <nav class="top-categories">
+                <div class="cat-wrapper">
+                    <a href="#" class="cat-link active"><i class="ph ph-lightning"></i> Ofertas</a>
+                    <a href="#" class="cat-link"><i class="ph ph-device-mobile"></i> Celulares</a>
+                    <a href="#" class="cat-link"><i class="ph ph-t-shirt"></i> Moda</a>
+                    <a href="#" class="cat-link"><i class="ph ph-armchair"></i> Casa</a>
+                    <a href="#" class="cat-link"><i class="ph ph-game-controller"></i> Gamer</a>
+                    <a href="#" class="cat-link"><i class="ph ph-baby"></i> Bebês</a>
+                    <a href="#" class="cat-link"><i class="ph ph-heartbeat"></i> Saúde</a>
+                    <a href="#" class="cat-link"><i class="ph ph-camera"></i> Fotografia</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero-section">
+            <div class="hero-banner">
+                <div class="hero-text">
+                    <span class="tag">FRETE GRÁTIS ACIMA DE R$29</span>
+                    <h1>Ofertas Relâmpago <br> de Março</h1>
+                    <div class="flash-timer">Termina em: <strong id="countdown">00:00:00</strong></div>
+                    <button class="btn-hero" onclick="window.location.href='produto.html'">Ver Detalhes do Fone i12</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="vitrine">
+            <h2 class="section-title">Recomendados para você</h2>
+            <div class="products-grid" id="productGrid">
+                </div>
+        </section>
+    </main>
+<footer class="main-footer">
+    <div class="container footer-grid">
+        <div class="footer-col">
+            <div class="logo-footer">
+                <i class="ph-fill ph-shopping-bag-open"></i>
+                <span>Nos acompanhe por<span>AQUI</span></span>
+            </div>
+            <p>Os melhores achadinhos da internet com preços que você só encontra aqui. Qualidade e confiança em cada clique.</p>
+            <div class="social-links">
+                <a href="#"><i class="ph ph-instagram-logo"></i></a>
+                <a href="#"><i class="ph ph-tiktok-logo"></i></a>
+                <a href="#"><i class="ph ph-whatsapp-logo"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h3>Navegação</h3>
+            <ul>
+                <li><a href="login.html">Minha Conta</a></li>
+                <li><a href="meuspedidos.html" class="link-restrito">Meus pedidos</a></li>
+                <li><a href="rastreio.html" class="link-restrito">Rastrear Envio</a></li>
+                <li><a href="politica.html">Políticas de Devolução</a></li>
+                
+
+
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Pagamento Seguro</h3>
+            <div class="payment-methods">
+                <i class="ph ph-pix-logo" title="Pix"></i>
+                <i class="ph ph-credit-card" title="Cartão de Crédito"></i>
+                <i class="ph ph-barcode" title="Boleto"></i>
+            </div>
+            <h3 style="margin-top: 20px;">Segurança</h3>
+            <div class="security-badges">
+                <span class="badge-ssl"><i class="ph ph-shield-check"></i> SSL Criptografado</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="container">
+            <p>&copy; 2026 Lucas MK - Todos os direitos reservados</p>
+        </div>
+    
+</footer>
+    <script src="script.js"></script>
+</body>
+</html>

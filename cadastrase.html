@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar Conta | LucasMK</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style-login.css"> </head>
+<body>
+
+    <div class="login-container">
+        <div class="login-header">
+            <a href="index.html" class="logo-login">
+                <i class="ph-fill ph-shopping-bag-open"></i>
+                <span>Lucas<span>MK</span></span>
+            </a>
+            <h1>Criar nova conta</h1>
+            <p>Rápido, fácil e seguro. Junte-se a nós!</p>
+        </div>
+
+        <form id="registerForm" class="login-form">
+            <div class="input-group">
+                <label for="name">Nome Completo</label>
+                <div class="input-field">
+                    <i class="ph ph-user"></i>
+                    <input type="text" id="name" placeholder="Ex: João Silva" required>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label for="email">E-mail</label>
+                <div class="input-field">
+                    <i class="ph ph-envelope"></i>
+                    <input type="email" id="email" placeholder="seu@email.com" required>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label for="password">Criar Senha</label>
+                <div class="input-field">
+                    <i class="ph ph-lock"></i>
+                    <input type="password" id="password" placeholder="Mínimo 6 caracteres" required>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label for="confirmPassword">Confirmar Senha</label>
+                <div class="input-field">
+                    <i class="ph ph-lock-simple"></i>
+                    <input type="password" id="confirmPassword" placeholder="Repita a senha" required>
+                </div>
+            </div>
+
+            <div class="terms-row" style="margin-bottom: 20px; font-size: 0.8rem; color: #757575;">
+                <input type="checkbox" id="terms" required>
+                <label for="terms">Li e aceito os <a href="#" style="color: var(--primary); font-weight: 700;">Termos de Uso</a></label>
+            </div>
+
+            <button type="submit" class="btn-login" id="btnRegister">Finalizar Cadastro</button>
+        </form>
+
+        <div class="divider">
+            <span>ou cadastre-se com</span>
+        </div>
+
+        <div class="social-login">
+            <button class="btn-social google">
+                <i class="ph-fill ph-google-logo"></i> Google
+            </button>
+            <button class="btn-social facebook">
+                <i class="ph-fill ph-facebook-logo"></i> Facebook
+            </button>
+        </div>
+
+        <p class="signup-link">
+            Já tem uma conta? <a href="login.html">Fazer Login</a>
+        </p>
+    </div>
+
+    <script src="script-cadastro.js"></script>
+</body>
+</html>

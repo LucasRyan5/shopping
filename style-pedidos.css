@@ -1,0 +1,90 @@
+:root {
+    --primary: #ee4d2d;
+    --bg: #f5f5f5;
+    --white: #ffffff;
+    --text-gray: #757575;
+    --success: #2ecc71;
+}
+
+.pedidos-container { padding: 30px 15px; max-width: 800px !important; }
+.page-title { font-size: 1.5rem; margin-bottom: 25px; font-weight: 800; }
+
+.orders-list { display: flex; flex-direction: column; gap: 20px; }
+
+.order-card {
+    background: var(--white);
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    overflow: hidden;
+    border: 1px solid #eee;
+}
+
+.order-header {
+    background: #fafafa;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #eee;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.order-id { color: var(--primary); }
+.order-date { color: var(--text-gray); }
+
+.order-body { padding: 20px; }
+
+.order-product { display: flex; gap: 15px; align-items: center; }
+.order-product img { width: 70px; height: 70px; border-radius: 10px; object-fit: cover; background: #f9f9f9; }
+
+.product-details h3 { font-size: 0.95rem; margin-bottom: 5px; }
+.product-details p { font-size: 0.8rem; color: var(--text-gray); }
+.price-tag { font-weight: 700; color: #333; margin-top: 5px; display: block; }
+
+.order-footer {
+    padding: 15px 20px;
+    border-top: 1px solid #f5f5f5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Status Indicators */
+.status-indicator { display: flex; align-items: center; gap: 8px; font-size: 0.85rem; font-weight: 700; }
+.dot { width: 10px; height: 10px; border-radius: 50%; }
+
+.pulse { background: var(--primary); animation: pulseEffect 1.5s infinite; }
+.completed { background: var(--success); }
+.status-text.green { color: var(--success); }
+
+@keyframes pulseEffect {
+    0% { box-shadow: 0 0 0 0 rgba(238, 77, 45, 0.4); }
+    70% { box-shadow: 0 0 0 8px rgba(238, 77, 45, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(238, 77, 45, 0); }
+}
+
+/* Botões */
+.btn-action {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-action.outline {
+    background: transparent;
+    border: 1px solid #ddd;
+    color: #666;
+}
+
+.btn-action:hover { opacity: 0.9; transform: scale(1.03); }
+
+@media (max-width: 500px) {
+    .order-footer { flex-direction: column; gap: 15px; align-items: flex-start; }
+    .btn-action { width: 100%; }
+}
